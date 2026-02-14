@@ -22,7 +22,7 @@ A full-stack MERN (MongoDB, Express.js, React, Node.js) trading platform clone i
 
 > ⚠️ **Note**: Some backend routes and authentication code are not pushed to this repository due to security considerations and API key restrictions. The current version includes core functionality with mock data support.
 
----
+------
 
 ## <img src="https://img.icons8.com/fluency/48/000000/camera.png" width="24"/> Frontend Overview
 
