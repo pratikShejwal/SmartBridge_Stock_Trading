@@ -24,7 +24,7 @@ A full-stack MERN (MongoDB, Express.js, React, Node.js) trading platform clone i
 
 ------
 
-## <img src="https://img.icons8.com/fluency/48/000000/camera.png" width="24"/> Frontend Overview
+## <img src="https://img.icons8.com/fluency/48/000000/camera.png" width="24"/> Frontend Overview  
 
 <div align="center">
   <img src="frontend/frontend-screenshot/Screenshot 2025-12-05 234118.png" alt="Frontend Landing Page" width="45%"/>
